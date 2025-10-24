@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Website Du Lịch Bản Yên Hoà
+
+Website giới thiệu du lịch Bản Yên Hoà, Xã Mỹ Lý, Tỉnh Nghệ An - một món quà công nghệ góp phần phát triển du lịch và quảng bá hình ảnh địa phương.
+
+## 🎯 Mục Đích
+
+Website được xây dựng nhằm:
+- Cung cấp thông tin đầy đủ, tin cậy về Bản Yên Hoà
+- Hỗ trợ khách du lịch tìm hiểu kỹ thông tin trước khi quyết định hành trình
+- Quảng bá hình ảnh và văn hóa địa phương
+- Thúc đẩy kinh tế du lịch bền vững
+
+## ✨ Tính Năng Nổi Bật
+
+- 🎬 **Video Showcase**: Giới thiệu qua video với hiệu ứng hover đẹp mắt
+- 🎨 **Bento Grid**: Bố cục lưới hiện đại với animation mượt mà
+- 🎡 **Circular Gallery**: Thư viện ảnh xoay tròn độc đáo
+- 🗺️ **Interactive Map**: Bản đồ tương tác với OpenStreetMap
+- 📜 **Scroll Reveal**: Hiệu ứng xuất hiện khi cuộn trang
+- ❓ **FAQ Section**: Câu hỏi thường gặp với animation mở/đóng
+- 🖼️ **Media Hover Effects**: Tất cả ảnh/video đều có animation khi hover
+- 📱 **Responsive Design**: Tối ưu cho desktop (yêu cầu chính)
+- 🎯 **User-Friendly**: Giao diện thân thiện, dễ sử dụng
+- ⚡ **Performance**: Tối ưu tốc độ tải trang
+
+## 🛠️ Công Nghệ Sử Dụng
+
+- **Next.js 16** - Framework React hiện đại với App Router
+- **TypeScript** - Phát triển type-safe
+- **Tailwind CSS 4** - Styling utility-first
+- **Framer Motion** - Animation mượt mà, chuyên nghiệp
+- **OpenStreetMap** - Bản đồ tương tác miễn phí
+- **Static Export** - Xuất tĩnh để deploy dễ dàng
 
 ## Getting Started
 
-First, run the development server:
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+This will generate a static export in the `out` directory.
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The site is configured for static export and can be deployed to:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Vercel**: Push to GitHub and connect to Vercel
+- **Netlify**: Drag and drop the `out` folder
+- **GitHub Pages**: Upload the `out` folder contents
+- **Any static hosting**: Upload the `out` folder
 
-## Deploy on Vercel
+### CI/CD Configuration
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project is ready for CI/CD with:
+- ESLint disabled during builds (`ignoreDuringBuilds: true`)
+- Static export enabled (`output: 'export'`)
+- Unoptimized images for static hosting
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+
+```
+├── app/
+│   ├── page.tsx          # Main landing page
+│   ├── layout.tsx        # Root layout with metadata
+│   └── globals.css       # Global styles
+├── components/
+│   ├── hero-section.tsx
+│   ├── navigation.tsx
+│   ├── destinations-section.tsx
+│   ├── destination-card.tsx
+│   ├── parallax-section.tsx
+│   ├── experience-section.tsx
+│   ├── gallery-section.tsx
+│   └── footer.tsx
+├── lib/
+│   └── utils.ts          # Utility functions
+└── public/               # Static assets
+```
+
+## Customization
+
+### Images
+Replace the Unsplash URLs in components with your own images:
+- `hero-section.tsx`
+- `destinations-section.tsx`
+- `experience-section.tsx`
+- `gallery-section.tsx`
+
+### Content
+Update destination data in:
+- `components/destinations-section.tsx`
+- `components/experience-section.tsx`
+
+### Styling
+Modify colors and fonts in:
+- `app/globals.css`
+- `app/layout.tsx`
+
+## License
+
+MIT
