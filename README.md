@@ -2,6 +2,8 @@
 
 Website giới thiệu du lịch Bản Yên Hoà, Xã Mỹ Lý, Tỉnh Nghệ An - một món quà công nghệ góp phần phát triển du lịch và quảng bá hình ảnh địa phương.
 
+View: https://quochung-cyou.github.io/YenHoa-Trip/
+
 ## 🎯 Mục Đích
 
 Website được xây dựng nhằm:
