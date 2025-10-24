@@ -8,17 +8,17 @@ const destinations = [
   {
     title: 'Tháp Cổ Xốp Lợt',
     description: 'Di tích kiến trúc nghệ thuật cấp tỉnh có tuổi đời 350-400 năm, cao 30m với phù điêu tinh xảo',
-    imageUrl: '/images/thap_xop_lot_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/thap_xop_lot_yen_hoa.jpg',
   },
   {
     title: 'Sông Nậm Nơn',
     description: 'Dòng sông uốn cong thơ mộng, nơi trải nghiệm đi thuyền kayak và khám phá vẻ đẹp thiên nhiên',
-    imageUrl: '/images/yen_hoa_song.jpg',
+    imageUrl: '/YenHoa-Trip/images/yen_hoa_song.jpg',
   },
   {
     title: 'Làng Nghề Dệt Thổ Cẩm',
     description: 'Làng nghề truyền thống với 100% hộ gia đình biết dệt, sản phẩm nổi tiếng cả nước bạn Lào',
-    imageUrl: '/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
   },
 ]
 

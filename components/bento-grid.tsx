@@ -15,35 +15,35 @@ const bentoItems: BentoItem[] = [
   {
     title: 'Bản Yên Hòa',
     description: 'Bản làng biên giới thanh bình với 95 hộ dân người Thái, nơi "viên ngọc thô" chờ được khám phá',
-    imageUrl: '/images/yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/yen_hoa.jpg',
     span: 'md:col-span-2 md:row-span-2',
     tag: 'Du Lịch Cộng Đồng'
   },
   {
     title: 'Tháp Cổ Xốp Lợt',
     description: 'Di tích kiến trúc 350-400 năm tuổi, cao 30m với phù điêu tinh xảo',
-    imageUrl: '/images/thap_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/thap_yen_hoa.jpg',
     span: 'md:col-span-1 md:row-span-1',
     tag: 'Di Tích Lịch Sử'
   },
   {
     title: 'Ẩm Thực Người Thái',
     description: 'Thưởng thức cơm lám, cá sông Nậm Nơn và rượu cần truyền thống',
-    imageUrl: '/images/am_thuc_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
     span: 'md:col-span-1 md:row-span-1',
     tag: 'Ẩm Thực'
   },
   {
     title: 'Sông Nậm Nơn',
     description: 'Dòng sông biên giới kết nối Việt - Lào, trải nghiệm chèo thuyền kayak',
-    imageUrl: '/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
     span: 'md:col-span-1 md:row-span-2',
     tag: 'Phiêu Lưu'
   },
   {
     title: 'Dệt Thổ Cẩm',
     description: 'Làng nghề truyền thống với 100% hộ gia đình biết dệt, sản phẩm nổi tiếng',
-    imageUrl: '/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
     span: 'md:col-span-2 md:row-span-1',
     tag: 'Nghề Truyền Thống'
   }

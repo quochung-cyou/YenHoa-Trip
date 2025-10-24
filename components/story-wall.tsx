@@ -21,7 +21,7 @@ const stories: Story[] = [
     excerpt: 'Câu chuyện về bà Lò Thị Mai, người phụ nữ Thái 78 tuổi, vẫn ngày ngày ngồi bên khung cửi dệt những tấm thổ cẩm truyền thống...',
     author: 'Nguyễn Minh Anh',
     date: '15/10/2024',
-    image: '/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
     category: 'Văn hóa',
     readTime: '5 phút'
   },
@@ -31,7 +31,7 @@ const stories: Story[] = [
     excerpt: 'Trải nghiệm leo núi 3 ngày 2 đêm qua Vườn Quốc gia Pù Mát, nơi thiên nhiên còn nguyên sơ và hoang dã nhất Việt Nam...',
     author: 'Trần Hoàng Long',
     date: '08/10/2024',
-    image: '/images/yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/yen_hoa.jpg',
     category: 'Phiêu lưu',
     readTime: '8 phút'
   },
@@ -41,7 +41,7 @@ const stories: Story[] = [
     excerpt: 'Khám phá ẩm thực độc đáo của người Thái: từ cơm lám thơm nức mùi tre, cá suối nướng tươi ngon, đến rượu cần đậm đà...',
     author: 'Phạm Thu Hà',
     date: '01/10/2024',
-    image: '/images/am_thuc_ban_yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
     category: 'Ẩm thực',
     readTime: '6 phút'
   },
@@ -51,7 +51,7 @@ const stories: Story[] = [
     excerpt: 'Tháp Cổ Xốp Lợt - công trình kiến trúc 400 năm tuổi với những câu chuyện huyền bí chưa được giải mã...',
     author: 'Lê Văn Đức',
     date: '25/09/2024',
-    image: '/images/thap_yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/thap_yen_hoa.jpg',
     category: 'Lịch sử',
     readTime: '7 phút'
   },
@@ -61,7 +61,7 @@ const stories: Story[] = [
     excerpt: 'Chèo kayak trên sông Nậm Nơn, ranh giới tự nhiên giữa Việt Nam và Lào, trải nghiệm độc đáo không thể bỏ lỡ...',
     author: 'Hoàng Minh Tuấn',
     date: '18/09/2024',
-    image: '/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
     category: 'Phiêu lưu',
     readTime: '5 phút'
   },
@@ -71,7 +71,7 @@ const stories: Story[] = [
     excerpt: 'Trải nghiệm sống cùng gia đình người Thái, từ việc nấu ăn, dệt vải, đến những câu chuyện bên bếp lửa...',
     author: 'Vũ Thị Lan',
     date: '10/09/2024',
-    image: '/images/yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/yen_hoa.jpg',
     category: 'Trải nghiệm',
     readTime: '6 phút'
   }

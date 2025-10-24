@@ -30,19 +30,19 @@ const culturalItems: CulturalItem[] = [
   {
     name: 'Khung Cửi Dệt',
     description: 'Công cụ truyền thống để dệt vải thổ cẩm, được truyền từ thế hệ này sang thế hệ khác',
-    image: '/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
     category: 'Nghề thủ công'
   },
   {
     name: 'Gùi',
     description: 'Chiếc giỏ tre đặc trưng của người Thái, dùng để đựng đồ khi lên rẫy',
-    image: '/images/yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/yen_hoa.jpg',
     category: 'Đồ dùng'
   },
   {
     name: 'Bếp Lửa',
     description: 'Trung tâm của ngôi nhà sàn, nơi gia đình quây quần và kể chuyện',
-    image: '/images/am_thuc_ban_yen_hoa.jpg',
+    image: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
     category: 'Kiến trúc'
   },
 ]
@@ -190,7 +190,7 @@ export function CulturalHub() {
             <div className="mb-6 rounded-2xl overflow-hidden">
               <div className="relative aspect-video bg-gradient-to-br from-emerald-100 to-teal-100">
                 <img
-                  src={selectedItem?.image || '/images/yen_hoa.jpg'}
+                  src={selectedItem?.image || '/YenHoa-Trip/images/yen_hoa.jpg'}
                   alt={selectedItem?.name || 'Nhà sàn người Thái'}
                   className="w-full h-full object-cover"
                 />

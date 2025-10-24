@@ -8,28 +8,28 @@ const categories = [
   {
     title: 'Tour Văn Hóa',
     description: 'Khám phá tháp cổ Xốp Lợt, học nghề dệt thổ cẩm và tham gia lễ hội Tết Hoa Quả',
-    imageUrl: '/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
     href: '/van-hoa',
     tag: 'Văn Hóa Thái'
   },
   {
     title: 'Ẩm Thực Địa Phương',
     description: 'Thưởng thức cơm lám, cá sông Nậm Nơn, rượu cần và rêu sông',
-    imageUrl: '/images/am_thuc_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
     href: '/am-thuc',
     tag: 'Ẩm Thực Thái'
   },
   {
     title: 'Phiêu Lưu Mạo Hiểm',
     description: 'Đi thuyền sông Nậm Nơn, chèo kayak, trekking biên giới và khám phá cầu treo',
-    imageUrl: '/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
     href: '/phieu-luu',
     tag: 'Mạo Hiểm'
   },
   {
     title: 'Nghỉ Dưỡng Thư Giãn',
     description: 'Homestay bản làng, ngắm cảnh sông Nậm Nơn và thăm quan tháp cổ',
-    imageUrl: '/images/homestay_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/homestay_ban_yen_hoa.jpg',
     href: '/nghi-duong',
     tag: 'Thư Giãn'
   }

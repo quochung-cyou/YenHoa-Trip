@@ -8,7 +8,7 @@ export default function PhieuLuuPage() {
     {
       title: 'Đi Thuyền Trên Sông Nậm Nơn',
       description: 'Trải nghiệm đi thuyền độc mộc 3.5km từ Mường Xén đến Bản Yên Hòa. Ngắm cảnh hai bên bờ sông với những bản làng, nhà sàn ẩn hiện sau vườn cây xanh mướt, người dân vượt sông, kéo lưới bắt cá.',
-      imageUrl: '/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
       highlights: [
         'Đi thuyền độc mộc 3.5km',
         'Sông biên giới Việt-Lào',
@@ -19,7 +19,7 @@ export default function PhieuLuuPage() {
     {
       title: 'Chèo Thuyền Kayak & SUP',
       description: 'Trải nghiệm các môn thể thao trên sông Nậm Nơn như chèo thuyền kayak, chèo thuyền SUP. Dòng sông kết nối từ vùng biên giới Việt-Lào với lòng hồ thủy điện Bản Vẽ.',
-      imageUrl: '/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/du_thuyen_song_nậm nơn_ban_yen_hoa.jpg',
       highlights: [
         'Chèo thuyền kayak trên sông',
         'Thể thao SUP paddle',
@@ -30,7 +30,7 @@ export default function PhieuLuuPage() {
     {
       title: 'Trekking Đến Bản Yên Hòa',
       description: 'Đi bộ 50km từ thị trấn Mường Xén đến xã Mỹ Lý, khám phá vùng núi cao biên giới. Đường biên giới giáp Lào dài 43.5km, cảnh quan núi rừng hùng vĩ.',
-      imageUrl: '/images/travel_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/travel_ban_yen_hoa.jpg',
       highlights: [
         'Trekking 50km vùng biên giới',
         'Đường biên giới 43.5km',
@@ -41,7 +41,7 @@ export default function PhieuLuuPage() {
     {
       title: 'Khám Phá Cầu Treo Dân Sinh',
       description: 'Trải nghiệm băng qua cầu treo dân sinh bắc qua sông Nậm Nơn, kết nối các bản làng. Cảm nhận cuộc sống của người dân vùng biên giới và chiêm ngưỡng cảnh quan thiên nhiên.',
-      imageUrl: '/images/cau_treo_dan_sinh_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/cau_treo_dan_sinh_yen_hoa.jpg',
       highlights: [
         'Cầu treo bắc qua sông Nậm Nơn',
         'Kết nối các bản làng',

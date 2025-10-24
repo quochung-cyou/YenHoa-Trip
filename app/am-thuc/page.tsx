@@ -8,7 +8,7 @@ export default function AmThucPage() {
     {
       title: 'Cơm Lám - Đặc Sản Người Thái',
       description: 'Thưởng thức cơm lám - món ăn truyền thống của người Thái được nấu trong ống tre tươi. Hạt gạo nếp thơm ngon hòa quyện với mùi hương của tre non, tạo nên hương vị độc đáo.',
-      imageUrl: '/images/am_thuc_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
       highlights: [
         'Cơm nếp nướng trong ống tre',
         'Món ăn truyền thống người Thái',
@@ -19,7 +19,7 @@ export default function AmThucPage() {
     {
       title: 'Cá Sông Nậm Nơn',
       description: 'Thưởng thức cá tươi sống được đánh bắt từ sông Nậm Nơn. Cá được chế biến theo nhiều cách: nướng, làm gỏi, nấu canh chua. Nguồn thủy hải sản cung cấp sinh kế cho người dân.',
-      imageUrl: '/images/am_thuc_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
       highlights: [
         'Cá tươi sống Nậm Nơn',
         'Chế biến đa dạng: nướng, gỏi, canh',
@@ -30,7 +30,7 @@ export default function AmThucPage() {
     {
       title: 'Rượu Cần - Văn Hóa Người Thái',
       description: 'Trải nghiệm văn hóa uống rượu cần độc đáo của người Thái tại Bản Yên Hòa. Rượu được lên men từ gạo nếp, uống bằng ống tre dài trong không khí sum vầy, ấm cúng.',
-      imageUrl: '/images/am_thuc_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
       highlights: [
         'Rượu lên men từ gạo nếp',
         'Uống bằng ống tre truyền thống',
@@ -41,7 +41,7 @@ export default function AmThucPage() {
     {
       title: 'Rêu Sông và Đặc Sản Địa Phương',
       description: 'Khám phá món rêu sông - đặc sản được vớt từ sông Nậm Nơn. Rêu được chế biến thành nhiều món ngon như rêu xào, rêu nướng. Thưởng thức các món ăn từ thiên nhiên.',
-      imageUrl: '/images/am_thuc_ban_yen_hoa.jpg',
+      imageUrl: '/YenHoa-Trip/images/am_thuc_ban_yen_hoa.jpg',
       highlights: [
         'Rêu sông Nậm Nơn',
         'Chế biến đa dạng món ngon',

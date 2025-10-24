@@ -17,7 +17,7 @@ const items: ScrollRevealItem[] = [
   {
     title: 'Bản Làng Biên Giới',
     description: 'Bản Yên Hòa nằm ở xã Mỹ Lý, huyện Kỳ Sơn, tỉnh Nghệ An - nơi có đường biên giới giáp với Lào dài tới 43.5km. Đúng như tên gọi, đến với Yên Hòa, du khách sẽ cảm nhận được sự bình yên của bản làng cùng sự hòa nhã, hiếu khách của người dân nơi đây.',
-    imageUrl: '/images/yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/yen_hoa.jpg',
     stats: [
       { label: 'Hộ Dân', value: '95' },
       { label: 'Dân Số', value: '386' },
@@ -29,7 +29,7 @@ const items: ScrollRevealItem[] = [
   {
     title: 'Tháp Cổ Xốp Lợt',
     description: 'Di tích kiến trúc nghệ thuật cấp tỉnh có tuổi đời 350-400 năm, cao 30m với phù điêu tinh xảo. Tháp được xây bằng gạch với hình tượng Phật, hoa sen, cúc, voi, ngựa... Đây là công trình tín ngưỡng quan trọng và linh thiêng của người dân bản Yên Hòa.',
-    imageUrl: '/images/thap_xop_lot_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/thap_xop_lot_yen_hoa.jpg',
     stats: [
       { label: 'Tuổi Đời', value: '350-400 năm' },
       { label: 'Chiều Cao', value: '30m' },
@@ -41,7 +41,7 @@ const items: ScrollRevealItem[] = [
   {
     title: 'Làng Nghề Dệt Thổ Cẩm',
     description: 'Bản Yên Hòa được công nhận là làng nghề Dệt thổ cẩm từ cuối năm 2017. 100% hộ gia đình biết dệt, với nghề truyền thống lâu đời về trồng dâu, nuôi tằm, ươm tơ, dệt vải thổ cẩm. Sản phẩm không chỉ nổi tiếng trong tỉnh mà còn với nhân dân nước bạn Lào vùng biên giới.',
-    imageUrl: '/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
+    imageUrl: '/YenHoa-Trip/images/van_hoa_nguoi_thai_ban_yen_hoa.jpg',
     stats: [
       { label: 'Hộ Biết Dệt', value: '100%' },
       { label: 'Công Nhận', value: '2017' },

@@ -23,7 +23,7 @@ export function HeroSection() {
       >
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60 z-10" />
         <img
-          src="/images/yen_hoa.jpg"
+          src="/YenHoa-Trip/images/yen_hoa.jpg"
           alt="Bản Yên Hòa - Nghệ An"
           className="h-[120vh] w-full object-cover"
         />
